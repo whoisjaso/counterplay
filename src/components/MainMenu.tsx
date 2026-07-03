@@ -65,6 +65,9 @@ export default function MainMenu() {
             The kingdoms are still being built. Story Mode is coming.
           </p>
         )}
+        <Link href="/online" className="btn btn-gold !py-3.5 rise-in rise-in-3">
+          ⚔️ Challenge a friend online
+        </Link>
       </nav>
 
       <p className="mt-8 font-mono2 text-[10.5px] tracking-[0.2em] uppercase text-[var(--ivory-dim)]">

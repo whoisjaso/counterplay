@@ -443,6 +443,12 @@ export default function PlayPage() {
             <button className="btn btn-gold !px-10 !py-4 text-base" onClick={startGame} disabled={!engineReady}>
               {engineReady ? `Face ${persona.name}` : "Summoning the engine…"}
             </button>
+            <Link
+              href="/online"
+              className="font-mono2 text-[11px] tracking-[0.18em] uppercase text-[var(--dim)] hover:text-[var(--gold)]"
+            >
+              ⚔️ or challenge a friend online →
+            </Link>
           </div>
         </div>
       </main>

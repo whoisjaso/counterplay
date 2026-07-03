@@ -43,6 +43,9 @@ export function SiteHeader() {
           <Link href="/play" className="btn !py-2 !px-4">
             Play
           </Link>
+          <Link href="/online" className="btn !py-2 !px-4">
+            Online
+          </Link>
           <Link href="/mind" className="btn !py-2 !px-4">
             Mind
           </Link>
